@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/logistics.css">
+    <link rel="stylesheet" href="../css/all.min.css">
+</head>
+<body>
+     <section class="packages">
+        <header>
+            <h1>الشركة الدولية للخدمات اللوجستية</h1>
+            <a href="#tasks">تسجيل طرد <i class="fas fa-add"></i></a>
+            <a href="#all-tasks">الطرود</a>
+            <a href="">التقارير اليومية</a>
+        </header>
+    </section>
+
+    <section class="tasks" id="tasks">
+    <div class="logistic-container">
+        <div class="form-side">
+            <h1>سجل استلام الطرود بالمكتب</h1>
+            <div class="add-package">
+                <form>
+                    <div class="input-group">
+                        <label for="company_name">اسم شركة الشحن</label>
+                        <input type="text" id="company_name" placeholder="ادخل شركة الشحن ">
+                    </div>
+                    <div class="input-group">
+                        <label for="pack_owner">اسم صاحب الطرد</label>
+                        <input type="text" id="pack_owner" placeholder="اسم  صاحب الطرد ">
+                    </div>
+                    <div class="grid-inputs">
+                        <div class="input-group">
+                            <label for="pack_num">رقم الطرد</label>
+                            <input type="number" id="pack_num" placeholder="رقم التتبع">
+                        </div>
+                        </div>
+                    <div class="input-group">
+                        <label for="employee_name">الموظف المستلم</label>
+                        <input type="text" id="employee_name" placeholder="اسمك الثنائي">
+                    </div>
+                </form>
+                  <button type="button" class="submit-btn" id="submit-btn">
+                        <span>تسجيل الطرد في النظام</span>
+                    </button>
+            </div>
+        </div>
+        <div class="visual-side">
+            <div class="visual-overlay"></div>
+            <div class="visual-content">
+                <h2>منظومة إدارة الشحنات الداخلية</h2>
+                <h4> بسرعة وسلاسة</h4>
+                <p>سجل، عدل، وتتبع الطرود الواردة إلى مقر الشركة في مكان واحد وبنقرة زر واحدة.</p>
+            </div>
+        </div>
+      </div>
+</section>
+<section class="all-tasks" id="all-tasks"  style="height: 100vh;">
+    <div>
+        <h2>سجل الطرود الحالية</h2>
+    </div>
+    <div class="add-btn"><a href="#tasks">إضافة طرد جديد <i class="fas fa-add"></i></a></div>
+    <div class="card-tasks" id="cardTaskContainer" >
+    </div>
+</section>
+</body>
+<script src="../js/logistics.js"></script>
+</html>
